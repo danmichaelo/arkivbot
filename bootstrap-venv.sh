@@ -1,6 +1,6 @@
 #!/bin/bash
 # Usage:
-# toolforge-jobs run bootstrap-venv --command "./bootstrap-venv.sh" --image python3.9 --wait
+# toolforge-jobs run bootstrap-venv --command "./bootstrap-venv.sh" --image python3.13 --wait
 set -euo pipefail
 
 rm -rf ENV
