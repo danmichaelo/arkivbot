@@ -29,8 +29,9 @@ echo 'true' > $STATUS
 echo ----------------------------------------------------------- >> $LOG
 echo `date` : Bot started >> $LOG
 echo ----------------------------------------------------------- >> $LOG
-stdbuf -o 0 python $PYWIKI/scripts/archivebot.py -lang:no -log:main.log Autoarkivering 2>&1 | tee -a $LOG
-stdbuf -o 0 python $PYWIKI/scripts/archivebot.py -lang:se -log:main.log "ArkivBot/config" 2>&1 | tee -a $LOG
+stdbuf -o 0 python $PYWIKI/pwb.py archivebot -lang:no -log:main.log Autoarkivering 2>&1 | tee -a $LOG
+stdbuf -o 0 python $PYWIKI/pwb.py archivebot -lang:nn -log:main.log Autoarkivering 2>&1 | tee -a $LOG
+stdbuf -o 0 python $PYWIKI/pwb.py archivebot -lang:se -log:main.log "ArkivBot/config" 2>&1 | tee -a $LOG
 echo ----------------------------------------------------------- >> $LOG
 echo `date` : Bot finished >> $LOG
 echo ----------------------------------------------------------- >> $LOG
